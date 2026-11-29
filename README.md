@@ -18,7 +18,7 @@
 
 
 
-
+Imagine you're having dinner with Jay-Z and your thot daughter shows up with her bisexual boyfriend, the waiter brings a skinnylicious menu but she's wearing polyester so she's cancelled, how many biracial people would win in a fight against 6-7 Labubus if they're autistic? But you can only choose between the man and the bear unless fine shyt clocks your tea.
 
 
 
