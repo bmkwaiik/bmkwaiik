@@ -1,4 +1,8 @@
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31l4cpnm2fsmfi4sxwh7ud7ffab4&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31l4cpnm2fsmfi4sxwh7ud7ffab4&redirect=true)
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31l4cpnm2fsmfi4sxwh7ud7ffab4&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31l4cpnm2fsmfi4sxwh7ud7ffab4&cover_image=true&theme=spotify-embed&show_offline=false&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true&mode=dark">
+  </a>
+</p>
  <div align="center">   
 
 ![](https://komarev.com/ghpvc/?username=bmkwaiik)
