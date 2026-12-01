@@ -13,8 +13,6 @@
 
 
 
-<img width="735" height="654" alt="ganstas" src="https://github.com/user-attachments/assets/891b14c6-696e-4c6a-95b6-a60a40ac42a8" />
-
 
 
 
